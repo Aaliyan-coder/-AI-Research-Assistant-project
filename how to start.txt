@@ -1,0 +1,3 @@
+Open GPT4All first (so the API server is running)
+Run python -m uvicorn main:app --host 0.0.0.0 --port 8765 --reload in the rag folder
+Open index.html
